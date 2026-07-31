@@ -1,0 +1,131 @@
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+收到 ajax_create_group 请求
+生成的群组码：2D08A0
+群组创建成功
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+2025-08-10 13:38:12 - User switched to language: zh
+2025-08-10 13:38:24 - User switched to language: zh
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+2025-08-10 18:55:41 - User switched to language: en
+2025-08-10 18:55:47 - User switched to language: zh
+2025-08-11 04:49:28 - User switched to language: en
+2025-08-11 04:49:32 - User switched to language: zh
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 ajax_create_group 请求
+生成的群组码：16A9BB
+群组创建成功
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 ajax_create_group 请求
+生成的群组码：806C3F
+群组创建成功
+2025-08-13 03:16:11 - User switched to language: en
+2025-08-13 03:16:52 - User switched to language: zh
+2025-08-13 13:41:46 - User switched to language: en
+2025-08-13 13:41:49 - User switched to language: zh
+2025-08-13 13:41:49 - User switched to language: en
+2025-08-13 22:59:54 - User switched to language: zh
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 ajax_create_group 请求
+生成的群组码：CE06A9
+群组创建成功
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 all_folders.php 的 ajax_create_folder 请求
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 ajax_create_folder 请求
+文件夹创建成功
+收到 ajax_create_group 请求
+生成的群组码：B185EB
+群组创建成功
+收到 ajax_create_group 请求
+生成的群组码：20D54D
+群组创建成功，ID: 
+收到 ajax_create_folder 请求
+文件夹创建成功
+2025-08-27 11:24:58 - User switched to language: en
+2025-08-27 11:25:01 - User switched to language: zh
+2025-08-27 11:25:01 - User switched to language: en
+2025-08-27 11:25:09 - User switched to language: zh
+2025-08-27 12:18:14 - User switched to language: en
+2025-08-27 12:18:20 - User switched to language: zh
+2025-08-27 12:29:17 - User switched to language: en
+2025-08-27 12:29:18 - User switched to language: zh
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+收到 all_folders.php 的 ajax_create_folder 请求
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+收到 all_folders.php 的 ajax_create_folder 请求
+收到 all_folders.php 的 ajax_create_folder 请求
+2026-06-11 03:01:28 - User switched to language: zh
+2026-06-11 03:01:31 - User switched to language: en
+收到 all_folders.php 的 ajax_create_folder 请求
+文件夹创建成功（来自 all_folders.php）
+2026-06-11 03:33:42 - User switched to language: zh

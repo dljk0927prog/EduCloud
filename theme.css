@@ -1,0 +1,500 @@
+/* 主题样式变量定义 */
+:root {
+    /* 浅色主题（默认）- 浅蓝白色渐变版本 */
+    --bg-primary: linear-gradient(135deg, #e3f2fd, #ffffff);
+    --bg-secondary: #f5f9ff;
+    --bg-tertiary: #e8f4fd;
+    --text-primary: #1a237e;
+    --text-secondary: #3949ab;
+    --text-muted: #5c6bc0;
+    --border-color: #bbdefb;
+    --border-light: #e3f2fd;
+    --shadow-color: rgba(26, 35, 126, 0.08);
+    --shadow-light: rgba(26, 35, 126, 0.04);
+    --accent-color: #1976d2;
+    --accent-hover: #1565c0;
+    --accent-light: #e8f0fe;
+    --success-color: #2e7d32;
+    --warning-color: #f57c00;
+    --danger-color: #d32f2f;
+    --info-color: #1976d2;
+    --link-color: #1976d2;
+    --link-hover: #1565c0;
+    --code-bg: #f5f9ff;
+    --table-border: #bbdefb;
+    --table-stripe: #f5f9ff;
+    --input-bg: #ffffff;
+    --input-border: #bbdefb;
+    --input-focus: #1976d2;
+    --button-bg: #1976d2;
+    --button-hover: #1565c0;
+    --button-text: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-border: #bbdefb;
+    --modal-bg: rgba(255, 255, 255, 0.95);
+    --modal-backdrop: rgba(26, 35, 126, 0.2);
+    --tooltip-bg: #1a237e;
+    --tooltip-text: #ffffff;
+    --dropdown-bg: rgba(255, 255, 255, 0.95);
+    --dropdown-border: #bbdefb;
+    --dropdown-hover: #f5f9ff;
+    
+    /* 简化渐变背景变量 - 浅蓝白色主题 */
+    --gradient-primary: linear-gradient(135deg, #1976d2, #42a5f5);
+    --gradient-secondary: linear-gradient(135deg, #5c6bc0, #7986cb);
+    --gradient-success: linear-gradient(135deg, #2e7d32, #388e3c);
+    --gradient-danger: linear-gradient(135deg, #d32f2f, #c62828);
+    --gradient-warning: linear-gradient(135deg, #f57c00, #ef6c00);
+    --gradient-info: linear-gradient(135deg, #42a5f5, #1976d2);
+    --gradient-light: linear-gradient(135deg, #f5f9ff, #e3f2fd);
+    --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(245, 249, 255, 0.9));
+    --gradient-login: linear-gradient(135deg, #1976d2, #42a5f5);
+    --gradient-header: linear-gradient(135deg, #1976d2, #42a5f5);
+    
+    /* 状态颜色变量 - 简化 */
+    --status-online: #2e7d32;
+    --status-offline: #5c6bc0;
+    --status-busy: #f57c00;
+    --status-away: #f57c00;
+    
+    /* 特殊背景变量 - 浅蓝白色主题 */
+    --bg-gradient-primary: linear-gradient(to right, #e3f2fd, #ffffff);
+    --bg-gradient-secondary: linear-gradient(to right, #f5f9ff, #ffffff);
+    --bg-gradient-tertiary: linear-gradient(135deg, #f5f9ff, #ffffff);
+    --bg-gradient-success: linear-gradient(135deg, #e8f5e8, #ffffff);
+    --bg-gradient-danger: linear-gradient(135deg, #ffebee, #ffffff);
+    --bg-gradient-warning: linear-gradient(135deg, #fff3e0, #ffffff);
+    --bg-gradient-info: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+[data-theme="dark"] {
+    /* 深色主题（夜视模式）- 简洁版本 */
+    --bg-primary: #202124;
+    --bg-secondary: #2d2e30;
+    --bg-tertiary: #3c4043;
+    --text-primary: #ffffff;
+    --text-secondary: #ffffff;
+    --text-muted: #ffffff;
+    --border-color: #3c4043;
+    --border-light: #5f6368;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    --accent-color: #8ab4f8;
+    --accent-hover: #aecbfa;
+    --accent-light: #1a3a5f;
+    --success-color: #81c995;
+    --warning-color: #fdd663;
+    --danger-color: #f28b82;
+    --info-color: #8ab4f8;
+    --link-color: #8ab4f8;
+    --link-hover: #aecbfa;
+    --code-bg: #2d2e30;
+    --table-border: #3c4043;
+    --table-stripe: #2d2e30;
+    --input-bg: #2d2e30;
+    --input-border: #5f6368;
+    --input-focus: #8ab4f8;
+    --button-bg: #8ab4f8;
+    --button-hover: #aecbfa;
+    --button-text: #202124;
+    --card-bg: #2d2e30;
+    --card-border: #3c4043;
+    --modal-bg: #2d2e30;
+    --modal-backdrop: rgba(0, 0, 0, 0.6);
+    --tooltip-bg: #3c4043;
+    --tooltip-text: #ffffff;
+    --dropdown-bg: #2d2e30;
+    --dropdown-border: #3c4043;
+    --dropdown-hover: #3c4043;
+    
+    /* 深色主题渐变背景变量 - 简化 */
+    --gradient-primary: linear-gradient(135deg, #1a3a5f, #2d2e30);
+    --gradient-secondary: linear-gradient(135deg, #3c4043, #2d2e30);
+    --gradient-success: linear-gradient(135deg, #1a3a1a, #2d2e30);
+    --gradient-danger: linear-gradient(135deg, #3a1a1a, #2d2e30);
+    --gradient-warning: linear-gradient(135deg, #3a2d1a, #2d2e30);
+    --gradient-info: linear-gradient(135deg, #1a3a5f, #2d2e30);
+    --gradient-light: linear-gradient(135deg, #2d2e30, #3c4043);
+    --gradient-card: linear-gradient(135deg, #2d2e30, #3c4043);
+    --gradient-login: linear-gradient(135deg, #1a3a5f, #2d2e30);
+    --gradient-header: linear-gradient(135deg, #1a3a5f, #2d2e30);
+    
+    /* 深色主题状态颜色变量 */
+    --status-online: #81c995;
+    --status-offline: #9aa0a6;
+    --status-busy: #fdd663;
+    --status-away: #fdd663;
+    
+    /* 深色主题特殊背景变量 */
+    --bg-gradient-primary: linear-gradient(to right, #1a3a5f, #202124);
+    --bg-gradient-secondary: linear-gradient(to right, #3c4043, #202124);
+    --bg-gradient-tertiary: linear-gradient(135deg, #2d2e30, #202124);
+    --bg-gradient-success: linear-gradient(135deg, #1a3a1a, #202124);
+    --bg-gradient-danger: linear-gradient(135deg, #3a1a1a, #202124);
+    --bg-gradient-warning: linear-gradient(135deg, #3a2d1a, #202124);
+    --bg-gradient-info: linear-gradient(135deg, #1a3a5f, #202124);
+}
+
+
+
+/* 平滑过渡效果 */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 通用样式应用 */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.container, .card, .modal-content {
+    background-color: var(--card-bg);
+    border-color: var(--card-border);
+}
+
+.btn {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border-color: var(--button-bg);
+}
+
+.btn:hover {
+    background-color: var(--button-hover);
+    border-color: var(--button-hover);
+}
+
+.form-control, .form-select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 0.2rem rgba(111, 203, 255, 0.25);
+}
+
+.table {
+    color: var(--text-primary);
+}
+
+.table th,
+.table td {
+    border-color: var(--table-border);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > td {
+    background-color: var(--table-stripe);
+}
+
+.navbar {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: var(--text-primary);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--accent-color);
+}
+
+.dropdown-menu {
+    background-color: var(--dropdown-bg);
+    border-color: var(--dropdown-border);
+}
+
+.dropdown-item {
+    color: var(--text-primary);
+}
+
+.dropdown-item:hover {
+    background-color: var(--dropdown-hover);
+    color: var(--text-primary);
+}
+
+.modal-content {
+    background-color: var(--modal-bg);
+    border-color: var(--card-border);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border-color);
+}
+
+.alert {
+    border-color: var(--border-color);
+}
+
+.alert-success {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.alert-warning {
+    background-color: rgba(255, 152, 0, 0.1);
+    color: var(--warning-color);
+    border-color: var(--warning-color);
+}
+
+.alert-danger {
+    background-color: rgba(244, 67, 54, 0.1);
+    color: var(--danger-color);
+    border-color: var(--danger-color);
+}
+
+.alert-info {
+    background-color: rgba(33, 150, 243, 0.1);
+    color: var(--info-color);
+    border-color: var(--info-color);
+}
+
+/* 代码块样式 */
+pre, code {
+    background-color: var(--code-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+/* 链接样式 */
+a {
+    color: var(--link-color);
+}
+
+a:hover {
+    color: var(--link-hover);
+}
+
+/* 工具提示样式 */
+.tooltip-inner {
+    background-color: var(--tooltip-bg);
+    color: var(--tooltip-text);
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
+
+/* 新增：渐变背景样式 */
+.gradient-primary {
+    background: var(--gradient-primary);
+}
+
+.gradient-secondary {
+    background: var(--gradient-secondary);
+}
+
+.gradient-success {
+    background: var(--gradient-success);
+}
+
+.gradient-danger {
+    background: var(--gradient-danger);
+}
+
+.gradient-warning {
+    background: var(--gradient-warning);
+}
+
+.gradient-info {
+    background: var(--gradient-info);
+}
+
+.gradient-light {
+    background: var(--gradient-light);
+}
+
+.gradient-card {
+    background: var(--gradient-card);
+}
+
+.gradient-login {
+    background: var(--gradient-login);
+}
+
+.gradient-header {
+    background: var(--gradient-header);
+}
+
+/* 新增：特殊背景渐变 */
+.bg-gradient-primary {
+    background: var(--bg-gradient-primary);
+}
+
+.bg-gradient-secondary {
+    background: var(--bg-gradient-secondary);
+}
+
+.bg-gradient-tertiary {
+    background: var(--bg-gradient-tertiary);
+}
+
+.bg-gradient-success {
+    background: var(--bg-gradient-success);
+}
+
+.bg-gradient-danger {
+    background: var(--bg-gradient-danger);
+}
+
+.bg-gradient-warning {
+    background: var(--bg-gradient-warning);
+}
+
+.bg-gradient-info {
+    background: var(--bg-gradient-info);
+}
+
+/* 新增：状态颜色样式 */
+.status-online {
+    background-color: var(--status-online);
+    color: white;
+}
+
+.status-offline {
+    background-color: var(--status-offline);
+    color: white;
+}
+
+.status-busy {
+    background-color: var(--status-busy);
+    color: white;
+}
+
+.status-away {
+    background-color: var(--status-away);
+    color: var(--text-primary);
+}
+
+/* 新增：按钮样式变体 */
+.btn-gradient-primary {
+    background: var(--gradient-primary);
+    color: var(--button-text);
+    border: none;
+}
+
+.btn-gradient-secondary {
+    background: var(--gradient-secondary);
+    color: var(--button-text);
+    border: none;
+}
+
+.btn-gradient-success {
+    background: var(--gradient-success);
+    color: white;
+    border: none;
+}
+
+.btn-gradient-danger {
+    background: var(--gradient-danger);
+    color: white;
+    border: none;
+}
+
+.btn-gradient-warning {
+    background: var(--gradient-warning);
+    color: var(--text-primary);
+    border: none;
+}
+
+.btn-gradient-info {
+    background: var(--gradient-info);
+    color: white;
+    border: none;
+}
+
+/* 新增：卡片样式变体 */
+.card-gradient {
+    background: var(--gradient-card);
+    border: 1px solid var(--border-color);
+}
+
+/* 新增：模态框样式变体 */
+.modal-gradient {
+    background: var(--gradient-card);
+}
+
+/* 新增：输入框样式 */
+.input-gradient {
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text-primary);
+}
+
+.input-gradient:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 0.2rem rgba(111, 203, 255, 0.25);
+}
+
+/* 新增：链接样式变体 */
+.link-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 新增：悬停效果 */
+.hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+/* 新增：响应式工具类 */
+@media (max-width: 768px) {
+    .mobile-hidden {
+        display: none;
+    }
+    
+    .mobile-full {
+        width: 100%;
+    }
+}
+
+/* 新增：动画类 */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+.slide-up {
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}

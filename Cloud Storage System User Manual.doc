@@ -1,0 +1,420 @@
+Cloud Storage System User Manual
+
+Table of Contents
+1. System Introduction
+2. Quick Start
+3. User Role Description
+4. Main Function Modules
+5. Detailed Usage Guide
+6. Frequently Asked Questions
+7. Technical Support
+
+1. System Introduction
+
+What is the Cloud Storage System?
+The Cloud Storage System is a file management and collaboration platform designed specifically for educational institutions. It adopts an administrator-managed account model, allowing users to securely store, manage, and share files, supporting group collaboration, and providing multilingual interface support.
+
+Key Features
+• Administrator-managed accounts: Accounts are created and managed by administrators to ensure system security
+• Secure and reliable: Uses secure user authentication and file encryption
+• Multilingual support: Supports Chinese, English, and Malay
+• Group collaboration: Supports creating study groups and sharing resources
+• Responsive design: Supports mobile, tablet, and computer access
+• Theme switching: Supports light and dark themes
+• File management: Complete file upload, download, and sharing functionality
+
+Account Management Features
+• Unified creation: All user accounts are created by system administrators
+• Secure allocation: Administrators assign unique usernames and initial passwords to each user
+• Permission control: Administrators can set different user permissions as needed
+• Centralized management: Facilitates system maintenance and user permission management
+
+2. Quick Start
+
+Important Note: Account Management
+• This system uses an administrator-managed account model
+• Users do not need to register themselves; accounts are created by system administrators
+• Administrators will assign you a username and initial password
+• Please change your password promptly after first login
+
+Step 1: Obtain Account Information
+1. Contact the system administrator to obtain account information
+2. The administrator will provide:
+   - Username
+   - Initial password
+   - System access URL
+
+Step 2: Log into the System
+1.Access the system login page
+
+2.Enter the username and password provided by the administrator
+
+3. Click "Login" to enter the system
+
+Step 3: Change Initial Password (Important)
+1.Immediately enter personal settings after login
+
+2.Change the initial password assigned by the administrator
+
+3. Set a secure personal password
+4. Save changes
+
+Step 4: Familiarize with the Interface
+• Dashboard: Your work center
+• File management: Upload and manage files
+• Group features: Join or create study groups
+• Personal settings: Manage account and preferences
+
+3. User Role Description
+
+Regular User (User)
+• Upload and manage personal files
+• Create and manage personal folders
+• Join groups for collaboration
+• Share files with other users
+• Manage personal settings
+
+Group Leader (Leader)
+• Has all permissions of regular users
+• Manage group files and folders
+• Invite and manage group members
+• Set group permissions
+• Review group applications
+
+Administrator (Admin)
+• Has all user permissions
+• Create and manage all user accounts (important responsibility)
+• Assign usernames and initial passwords to users
+• Manage user permissions and roles
+• Create and manage all groups
+• System settings and maintenance
+• View system statistics
+• Handle user account-related issues
+
+4. Main Function Modules
+
+Dashboard
+
+
+Function Description: System main page displaying personal statistics and quick operation access
+Main Features:
+• View personal file statistics
+• Quick file upload
+• Access groups
+• View notifications
+• Personal settings
+
+File Management
+
+Function Description: Manage your personal files, supporting upload, download, delete and other operations
+Main Features:
+• File upload (supports multiple files)
+• File download/delete (click "Manage Files" first, then select files to download and the toolbar will appear below)
+
+• File search and filtering
+
+
+
+Folder Management
+
+
+Function Description: Create and manage folders to organize file structure
+Main Features:
+• Create new folders
+  
+• Delete folders (click "Manage Folders" in the top right corner to open the toolbar)
+
+• Move/copy files to folders, delete/download files (click "Manage Files" in the top right corner to open the toolbar)
+
+• Upload files within folders
+
+
+Group Features
+
+Function Description: Create and participate in study groups for collaborative learning
+Main Features:
+• Create groups
+
+
+
+• Join groups (click "Browse Groups" next to create group and enter group invite code to apply to group owner)
+ 
+• Manage group members (limited to group owners and group administrators)
+
+• Group file/folder sharing
+
+• Group settings
+
+
+Notification System
+
+
+Function Description: Receive system notifications and important messages
+Main Features:
+• View all notifications
+• Mark notifications as read
+• Clear old notifications
+• Notification settings
+
+
+
+Personal Settings
+
+
+Function Description: Manage personal profile and system preferences
+Main Features:
+• Edit personal profile
+• Change password
+• Select theme (light/dark)
+• Select language
+• Account management
+
+5. Detailed Usage Guide
+
+Account Management Instructions
+
+Account Acquisition Process
+1.System administrator creates user account
+ 
+2.Administrator assigns username and initial password
+
+3. Administrator notifies user of account information
+4. User logs into system using assigned information
+
+First Login Steps
+1. Enter the username and password provided by the administrator on the login page
+2. Click "Login Now" to enter the system
+3. Change the initial password immediately after login (security requirement)
+
+Password Management
+• Must change initial password after first login
+• Set strong password (containing letters, numbers, special characters)
+• Regularly change password to ensure account security
+• Contact administrator to reset if password is forgotten
+
+Dashboard Usage
+
+User Dashboard
+
+• File statistics: View number of uploaded files and storage usage
+• Quick operations: Upload files, create folders, view groups
+• Recent activity: Display recent file and group activities
+• Notification center: View system notifications and messages
+
+Administrator Dashboard
+
+• System statistics: View user count, file count, storage usage
+• User management: Add, edit, delete user accounts
+• Group management: Create and manage groups
+• System settings: Configure system parameters and preferences
+
+File Management
+
+Upload Files
+
+1.Click "Upload File" button
+
+
+
+
+
+
+2. Select files to upload (supports multiple selection)
+
+3. Click "Start Upload"
+4. Wait for upload to complete
+
+Supported file types: All types
+File size limit: Maximum 100MB per file
+
+Manage Files
+• View files: Click filename to view file details
+
+• Download files: Click download button to save locally
+• Delete files: Select files then click delete button
+
+• Search files: Use search box to search by filename
+
+
+
+
+
+
+
+• Filter files: Filter by file type
+
+
+Folder Management
+
+Create Folders
+1.Click "Create Folder" button
+
+2.Enter folder name
+
+3. Click "Create" to complete
+
+Manage Folders
+ 
+• Delete: Select folder then click delete
+• Move files: Drag files to target folder
+
+Group Features
+
+Create Groups
+1.Click "Create Group" button
+
+2.Enter group name
+
+3. Click "Create" to complete
+
+Join Groups
+1.Browse available group list
+
+2.Click "Join Group" button
+
+3. Wait for group administrator approval
+4. Participate in group activities after approval
+
+Manage Groups (Leader Permissions)
+• Member management: Invite, remove group members/Permission settings: Set member permissions
+
+
+
+
+
+
+
+• File management: Upload and manage group files
+
+• Group settings: Modify group information
+
+
+Notification System
+
+View Notifications
+1.Click notification button (bell icon)
+
+2. View all unread notifications
+3. Click notification to view details
+
+
+Manage Notifications
+• Mark as read: Click notification to mark as read
+• Clear notifications: Delete unnecessary notifications
+
+
+Personal Settings
+
+Edit Personal Profile
+1. Click personal profile button
+2. Select "Personal Settings"
+
+2.Modify username, email and other information
+
+4. Click "Save Changes"
+
+Change Password
+1.On personal settings page
+
+2. Enter current password
+3. Enter new password
+4. Confirm new password
+5. Click "Save Changes"
+
+
+
+
+
+
+Theme and Language Settings
+ OR 
+• Theme switching: Switch between light and dark themes
+• Language selection: Choose interface language (Chinese/English/Malay)
+
+• Auto-save: All settings are automatically saved
+
+6. Frequently Asked Questions
+
+Account and Login Issues
+
+Q: How to get an account?
+A: Contact the system administrator, who will create an account and provide you with a username and initial password.
+
+Q: What if I forget my password?
+A: Contact the system administrator to reset the password, who will assign you a new initial password.
+
+Q: Username or password incorrect?
+A: Please check if the username and password are correct, paying attention to case sensitivity. Contact the administrator to confirm account information if in doubt.
+
+Q: What should I pay attention to during first login?
+A: Must change the initial password immediately after first login and set a secure personal password.
+
+File Upload Issues
+
+Q: File upload failed?
+A: Please check if file size exceeds the 100MB limit and if network connection is normal.
+
+Q: What file types are supported?
+A: The system supports all file types, including documents, images, videos, audio, etc.
+
+Group Issues
+
+Q: How to join a group?
+A: Browse available groups on the group page, click "Join Group" and wait for administrator approval.
+
+Q: Group application rejected?
+A: Contact the group administrator to understand the rejection reason, or try joining other groups.
+
+Sharing Issues
+
+Q: How to share files?
+A: Select the file to share, click "Share" button, choose sharing target and send request.
+
+Q: How to revoke file sharing?
+A: Find the sharing to revoke on the sharing management page, click "Revoke" button.
+
+Settings Issues
+
+Q: How to change theme?
+A: Select "Theme Settings" on the personal settings page, choose light or dark theme.
+
+Q: How to change language?
+A: Select "Language Settings" on the personal settings page, choose your preferred language.
+
+7. Technical Support
+
+Contact Information
+
+If you encounter problems during use, you can get help through the following methods:
+
+• In-system help: Click the "User Manual" button in the top right corner of the page
+• Online help: View this user manual
+• Technical support: Contact the system administrator
+
+System Requirements
+
+• Browser: Chrome, Firefox, Safari, Edge (latest version)
+• Network: Stable internet connection
+• Device: Computer, tablet, mobile phone can all be used
+
+Best Practices
+
+1. Regular backup: Important files are recommended to be backed up locally
+2. Password security: Use strong passwords and change them regularly
+3. File organization: Use folders to reasonably organize files
+4. Permission management: Reasonably set file and group permissions
+5. Timely updates: Keep browser and system updated
+
+Update Log
+
+v1.0.0 (2024)
+• Initial version release
+• Support file upload, download, sharing
+• Support group collaboration features
+• Support multilingual interface
+• Support theme switching
+• Support notification system
+
+Thank you for using the Cloud Storage System!
+
+If you have any questions or suggestions, please contact the technical support team at any time.
