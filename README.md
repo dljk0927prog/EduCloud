@@ -144,15 +144,15 @@ That’s it — you can start using the system right away.
 |---|---|
 | ![Dashboard](assets/screenshots/dashboard.png) | ![Files](assets/screenshots/files.png) |
 
-| Groups | Admin Dashboard |
+| Group | Admin Dashboard |
 |---|---|
-| ![Groups](assets/screenshots/groups.png) | ![Admin](assets/screenshots/admin.png) |
+| ![Group](assets/screenshots/group.png) | ![Admin](assets/screenshots/admin.png) |
 
 ---
 
 ## 🎬 Demo Video
 
-Demo video coming soon.
+👉 **[Watch Demo Video](https://drive.google.com/file/d/1xF6p-yr77TdSdPGtFhlg-F40U6W6n61O/view?usp=sharing)**
 
 ---
 
@@ -160,6 +160,7 @@ Demo video coming soon.
 
 | Resource | Link |
 |---|---|
+| 🎬 Demo Video | [Watch](https://drive.google.com/file/d/1xF6p-yr77TdSdPGtFhlg-F40U6W6n61O/view?usp=sharing) |
 | 💻 Local (XAMPP) | `http://localhost/EduCloud/` |
 | 📦 GitHub Repository | [dljk0927prog/EduCloud](https://github.com/dljk0927prog/EduCloud) |
 
